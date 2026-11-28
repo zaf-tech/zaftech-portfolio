@@ -12,7 +12,7 @@ type ChatMessage = {
 const WELCOME_MESSAGE: ChatMessage = {
   role: "assistant",
   content:
-    "Hi, I am Zaftech's AI assistant. I can help with our services, implementation approach, and next steps. How can I help?",
+    "Hi, I'm Zaftech's AI assistant. I can explain how AI agents can automate your business processes, how onboarding works, and what a first project could look like. What kind of work takes most of your team's time?",
 };
 
 function getSessionId(): string {
@@ -94,7 +94,7 @@ export default function ChatWidget() {
           <div className="flex items-center justify-between border-b border-blue-400/20 px-4 py-3">
             <div>
               <p className="text-sm font-semibold text-blue-200">Zaftech Assistant</p>
-              <p className="text-xs text-blue-300/70">Answers about services and implementation</p>
+              <p className="text-xs text-blue-300/70">Ask me how AI can automate your work</p>
             </div>
             <button
               type="button"
@@ -134,7 +134,7 @@ export default function ChatWidget() {
               <input
                 value={input}
                 onChange={(event) => setInput(event.target.value)}
-                placeholder="Ask about pricing, process, or services"
+                placeholder="Tell me a process you want to automate"
                 className="flex-1 rounded-lg border border-blue-400/30 bg-slate-800 px-3 py-2 text-sm text-blue-100 placeholder:text-blue-300/50 focus:border-blue-300 focus:outline-none"
               />
               <button
