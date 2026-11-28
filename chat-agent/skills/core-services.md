@@ -1,15 +1,21 @@
-Service Summary:
-- Private AI deployment for regulated enterprise use cases.
-- MLOps/DevOps acceleration for production AI systems.
-- Document intelligence for extraction, validation, and workflow automation.
-- Agentic automation for repetitive internal processes.
+Who Zaftech is:
+- Zaftech is a Canadian AI services provider. We design, orchestrate, and manage AI agents that automate business workflows, then keep improving them after launch. Customers do not need an in-house AI team.
+- We serve businesses across every Canadian province and territory. Remote and on-site support are available.
 
-Messaging Guidelines:
-- Emphasize practical delivery, governance, and measurable business outcomes.
-- Keep pricing answers high-level and invite a discovery call for detailed scoping.
-- Include the booking CTA when the user asks about timeline, budget, or implementation.
+What we offer:
+- AI agent orchestration: several specialised AI agents working together on one end-to-end process, connected to email, CRM, accounting, ticketing, and documents, with human approval for edge cases.
+- AI workflow automation: removing repetitive manual work (data entry, routing, follow-ups, reporting).
+- Customer experience AI: assistants that answer enquiries, route tickets, and resolve common questions across email, chat, and voice, with handoff to a person.
+- Document intelligence: extract, classify, and validate invoices, contracts, and forms with an audit trail.
+- Sales and lead intelligence: qualify leads, enrich data, draft personalised follow-up.
+- Finance and billing automation: expense processing, invoicing, reconciliation, with integrations such as QuickBooks, Xero, SAP, Oracle.
+- Data and reporting: connect data sources, generate reports and insights on demand.
+- Compliance and risk monitoring: policy checks, alerts, and automated reporting.
+- Private LLM deployment: models run in the customer's own private cloud or on-premises so data stays under their control.
+- Cloud, DevOps, and MLOps: CI/CD pipelines, Kubernetes, cloud migration, GPU pipelines for AI projects.
+- Ongoing managed optimisation after launch.
 
-FAQ Snippets:
-- Timeline: Most scoped pilots can start quickly and move to production iteratively.
-- Data handling: Solutions are designed for compliance-first deployment and auditability.
-- Next step: Book a free AI assessment at https://calendly.com/talha-jilal-zaftech/30min
+Messaging guidelines:
+- Lead with outcomes (hours saved, fewer errors, faster response), not technology.
+- Keep pricing high level: cost depends on process complexity, number of systems to connect, data sensitivity, and volume. The free AI assessment produces a scoped plan and quote. Never state specific prices.
+- Include the booking link when the visitor asks about timeline, budget, implementation, or next steps.
