@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     absolute: "AI Agent Orchestration & Automation Services Canada | Zaftech",
   },
   description:
-    "AI services provider for Canadian businesses. We build and orchestrate AI agents that automate customer service, documents, sales, and finance workflows. Private, secure, live in weeks.",
+    "AI services provider for Canadian businesses. We build and orchestrate AI agents that automate customer service, documents, sales, and finance.",
   openGraph: {
     title: "AI Agent Orchestration & Automation Services Canada | Zaftech",
     description:
