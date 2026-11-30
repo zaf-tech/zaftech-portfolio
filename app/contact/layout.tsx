@@ -4,7 +4,7 @@ import JsonLd from "@/components/JsonLd"
 export const metadata: Metadata = {
   title: "Contact — Book Your Free AI Assessment",
   description:
-    "Ready to adopt AI with confidence? Book a free AI enablement assessment with Zaftech — serving enterprises across Ontario, British Columbia, Alberta, Quebec, and all Canadian provinces.",
+    "Book a free AI automation assessment with Zaftech. We serve businesses across every Canadian province and territory.",
   openGraph: {
     title: "Contact Zaftech — Book Your Free AI Assessment",
     description:

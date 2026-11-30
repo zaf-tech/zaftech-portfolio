@@ -12,7 +12,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   if (!province) return {}
   return {
     title: `Enterprise AI Consulting in ${province.name}`,
-    description: `Zaftech delivers private LLMs, agentic AI, and compliance-first AI adoption for enterprises in ${province.name}. PIPEDA-compliant, production-ready in weeks. Serving the ${province.industryDescription}.`,
+    description: `Zaftech builds AI agents and automation for ${province.name} businesses. Private, PIPEDA-minded, live in weeks. Free AI assessment.`,
     openGraph: {
       title: `Enterprise AI Consulting in ${province.name} | Zaftech`,
       description: `Private LLMs, agentic AI agents, and compliance-first AI adoption for ${province.name} enterprises. Serving the ${province.industryDescription}.`,

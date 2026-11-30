@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     template: "%s | Zaftech",
   },
   description:
-    "Zaftech designs, orchestrates, and manages AI agents that automate your business workflows — customer service, documents, sales, and finance. Private, secure, and live in weeks.",
+    "Zaftech designs, orchestrates, and manages AI agents that automate your business workflows. Private, secure, and live in weeks.",
   openGraph: {
     type: "website",
     siteName: "Zaftech",
