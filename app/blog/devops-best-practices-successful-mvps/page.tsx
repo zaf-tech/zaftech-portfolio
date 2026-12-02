@@ -132,6 +132,13 @@ export default function BlogPost() {
           ))}
           <h3 className="text-xl font-bold text-primary mt-10 mb-2">Conclusion</h3>
           <p>{post.conclusion}</p>
+          <p>
+            Zaftech helps engineering teams build this foundation with{" "}
+            <Link href="/services" className="text-accent font-semibold hover:underline">
+              managed AI and automation services
+            </Link>{" "}
+            tailored to fast-moving MVPs.
+          </p>
         </section>
 
         {/* Interactive Feedback Section */}
