@@ -389,16 +389,6 @@ export default function Home() {
                 specialties: "IoT Architecture · Edge Computing · Industrial AI · Digital Transformation",
               },
               {
-                initials: "R",
-                gradient: "from-blue-500 to-purple-600",
-                avatarGradient: "from-blue-400 to-purple-500",
-                name: "Ramish",
-                role: "Software Engineer & Cloud Solutions Architect",
-                bio: "Builds production-ready AI applications and cloud infrastructure that drive measurable operational improvements.",
-                credentials: "",
-                specialties: "Full-Stack · Node.js · React · Cloud Architecture · CI/CD",
-              },
-              {
                 initials: "AB",
                 gradient: "from-purple-500 to-pink-600",
                 avatarGradient: "from-purple-400 to-pink-500",
