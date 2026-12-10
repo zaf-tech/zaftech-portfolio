@@ -4,7 +4,7 @@ import JsonLd from "@/components/JsonLd"
 export const metadata: Metadata = {
   title: "AI-Powered CI/CD Pipeline Analysis: Cut Cloud Costs by 60%",
   description:
-    "Learn how AI-powered pipeline analysis and intelligent dashboards reduce cloud costs by 60% while improving deployment efficiency and detecting infrastructure drift.",
+    "How AI-powered pipeline analysis and intelligent dashboards cut cloud costs by 60% while improving deployment efficiency.",
   openGraph: {
     title: "AI-Powered CI/CD Pipeline Analysis: Cut Cloud Costs by 60% | Zaftech",
     description:
