@@ -1,7 +1,7 @@
 // Usage: node scripts/check-routes.mjs http://localhost:3000
 // Crawls every URL in /sitemap.xml and fails on non-200 or error pages.
 const base = process.argv[2] || "http://localhost:3000"
-const must = ["/ai-automation"]
+const must = ["/ai-automation", "/ai-receptionist-clinics-gta"]
 const sm = await (await fetch(base + "/sitemap.xml")).text()
 const urls = [...new Set([...sm.matchAll(/<loc>https?:\/\/[^/<]+([^<]*)<\/loc>/g)].map((m) => m[1] || "/"))]
 for (const m of must) if (!urls.includes(m)) urls.push(m)
