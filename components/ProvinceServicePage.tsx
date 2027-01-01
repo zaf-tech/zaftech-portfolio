@@ -109,7 +109,7 @@ export default function ProvinceServicePage({ province }: ProvinceServicePagePro
                 {
                   title: "Private LLM Deployment",
                   description:
-                    "Run fully private, on-premises or VPC-hosted LLMs. Your data stays in Canada — fully PIPEDA-compliant by design.",
+                    "Run fully private, on-premises or VPC-hosted LLMs. Your data stays in Canada — designed with PIPEDA in mind.",
                 },
                 {
                   title: "Finance & Operations AI",
@@ -127,9 +127,9 @@ export default function ProvinceServicePage({ province }: ProvinceServicePagePro
                     "Build production-grade AI applications — document Q&A systems, decision engines, and domain-specific copilots.",
                 },
                 {
-                  title: "PIPEDA-Compliant Architecture",
+                  title: "PIPEDA-Minded Architecture",
                   description:
-                    "Every solution is designed from day one to meet Canadian privacy law — governance built in, not bolted on.",
+                    "Every solution is designed from day one with Canadian privacy law in mind — governance built in, not bolted on.",
                 },
               ].map(({ title, description }) => (
                 <div key={title} className="flex items-start gap-4">
@@ -154,11 +154,11 @@ export default function ProvinceServicePage({ province }: ProvinceServicePagePro
         <div className="container-custom">
           <div className="max-w-3xl mx-auto bg-slate-800/60 border border-blue-500/30 rounded-2xl p-8 backdrop-blur-sm text-center">
             <h2 className="text-2xl font-heading font-bold text-blue-200 mb-4">
-              PIPEDA-Compliant AI for {province.name}
+              PIPEDA-Minded AI for {province.name}
             </h2>
             <p className="text-blue-300/70 leading-relaxed mb-6">
-              Every AI solution Zaftech delivers in {province.name} is architected to comply with
-              Canada&apos;s Personal Information Protection and Electronic Documents Act (PIPEDA).
+              Every AI solution Zaftech delivers in {province.name} is architected with
+              Canada&apos;s Personal Information Protection and Electronic Documents Act (PIPEDA) in mind.
               Your data stays in Canada. Full audit trails. No third-party data exposure.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
